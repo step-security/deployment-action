@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "node",
+  "upstream": {
+    "repository": "chrnorm/deployment-action",
+    "synced_tag": "v2.0.8",
+    "synced_commit": "500aa6a23c81ffa1acf71072aee3cfa2cc2e556a",
+    "archived": false
+  }
+}
